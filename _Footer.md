@@ -1,0 +1,1 @@
+Canale Slack #gdpr - Italia WP Comunity - italia-wp-community.slack.com
